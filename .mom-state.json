@@ -1,0 +1,20 @@
+{
+  "drawings": {
+    "calendar-2024": {
+      "intensity": 4,
+      "mode": "calendar",
+      "ref": "2024",
+      "text": "MISHA",
+      "updated_at": "2026-04-17T04:24:55.204171+00:00"
+    },
+    "trailing": {
+      "intensity": 4,
+      "mode": "trailing",
+      "ref": "2026-04-17",
+      "text": "SSD TECH",
+      "updated_at": "2026-04-17T04:28:38.247562+00:00"
+    }
+  },
+  "managed_by": "mom",
+  "version": 1
+}
